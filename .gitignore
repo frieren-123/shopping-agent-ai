@@ -8,3 +8,8 @@ debug_*
 *.log
 *.png
 *.html
+
+# Local Playwright browser authentication state
+/auth.json
+/auth_*.json
+/playwright/.auth/
